@@ -22,7 +22,7 @@ Lab meetings will be held on Mondays, 3:30 -- 4:45 pm in Poulton 255. Please edi
 | November 16  | The Emergent Symbolic Structure of ANNs (Hyun) |  |
 | November 23  | Guest Presentation: [Bastian Bunzeck](https://bbunzeck.github.io/) (Bielefeld University) |  |
 | November 30  | Guest Presentation: [Samuel Amouyal](https://samsam3232.github.io/) (Tel Aviv University) | |
-| December 7 | Next Feature Prediction in LMs (Hyun by Zoon? If that's ok) |  |
+| December 7 | Guest Presentation?: [Sathvik Nair](https://sathvikn.github.io/) (UMD) |  |
 
 ## Onboarding
 
